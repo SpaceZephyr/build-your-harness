@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>审稿标准 · 五步流程</title>
+<style>
+  :root {
+    --bg: #FAF9F6;
+    --surface: #FFFFFF;
+    --surface-subtle: #F4F2EC;
+    --ink: #1A1A18;
+    --ink-2: #52514D;
+    --ink-3: #85837B;
+    --line: #E6E4DC;
+    --line-strong: #D2CFC5;
+    --accent: #185FA5;
+    --accent-soft: #EBF3FB;
+    --alert: #A6361C;
+    --alert-soft: #FBEFE9;
+    --alert-border: #EAC5B8;
+    --dot-off: #D9D6CD;
+  }
+
+  [data-theme="dark"] {
+    --bg: #141413;
+    --surface: #1D1D1B;
+    --surface-subtle: #262623;
+    --ink: #F2F0EA;
+    --ink-2: #B5B3AB;
+    --ink-3: #7E7C74;
+    --line: #2E2E2A;
+    --line-strong: #3E3E38;
+    --accent: #6BA9E8;
+    --accent-soft: rgba(107, 169, 232, 0.14);
+    --alert: #E87D64;
+    --alert-soft: rgba(232, 125, 100, 0.14);
+    --alert-border: rgba(232, 125, 100, 0.34);
+    --dot-off: #404039;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 40px 28px 44px;
+    line-height: 1.5;
+  }
+
+  .page {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--ink);
+  }
+
+  .theme-btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-2);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  /* Timeline Flow */
+  .flow {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .flow::before {
+    content: "";
+    position: absolute;
+    left: 21px;
+    top: 32px;
+    bottom: 32px;
+    width: 1.5px;
+    background: var(--line-strong);
+  }
+
+  .step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .node {
+    position: relative;
+    z-index: 1;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .step.is-alert .node {
+    background: var(--alert);
+    border-color: var(--alert);
+    color: #FFFFFF;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 24px 22px;
+  }
+
+  .step.is-alert .card {
+    border-color: var(--alert-border);
+    background: linear-gradient(180deg, var(--alert-soft) 0%, var(--surface) 48%);
+  }
+
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .card-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.3px;
+  }
+
+  .step.is-alert .card-title {
+    color: var(--alert);
+  }
+
+  .badge {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 7px;
+    padding: 3px 11px;
+    white-space: nowrap;
+  }
+
+  .step.is-alert .badge {
+    color: var(--alert);
+    background: var(--alert-soft);
+    border: 1px solid var(--alert-border);
+  }
+
+  .lead {
+    font-size: 15.5px;
+    color: var(--ink-2);
+    margin-bottom: 14px;
+  }
+
+  /* Big Clean 4-Column Chips */
+  .chips-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .chip {
+    text-align: center;
+    padding: 10px 8px;
+    background: var(--surface-subtle);
+    border-radius: 9px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .step.is-alert .chip {
+    background: var(--alert-soft);
+    color: var(--alert);
+  }
+
+  /* Step 2 Compact Priority Rows */
+  .tier-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .tier-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 14px;
+    background: var(--surface-subtle);
+    border-radius: 9px;
+    flex-wrap: wrap;
+  }
+
+  .tier-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink-3);
+    min-width: 82px;
+  }
+
+  .dots {
+    display: inline-flex;
+    gap: 3px;
+  }
+
+  .dots i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    display: block;
+  }
+
+  .dots i.off {
+    background: var(--dot-off);
+  }
+
+  .tier-words {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 16.5px;
+    font-weight: 650;
+    color: var(--ink);
+  }
+
+  .tier-words span.sep {
+    color: var(--line-strong);
+    font-weight: 400;
+  }
+
+  .scan-line {
+    margin-top: 12px;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+
+  .scan-line strong {
+    color: var(--ink);
+    font-weight: 650;
+  }
+
+  /* Step 4 Big 3 Questions */
+  .q-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .q-item {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 9px 14px;
+    background: var(--surface-subtle);
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .q-item em {
+    font-style: normal;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  /* Step 5 Big Priority Pipeline */
+  .pipe {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .pipe-step {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    padding: 11px 12px;
+    background: var(--surface-subtle);
+    border-radius: 9px;
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .pipe-step em {
+    font-style: normal;
+    color: var(--accent);
+    margin-right: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 14px;
+  }
+
+  .pipe-arrow {
+    color: var(--ink-3);
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  /* Compact Footer */
+  .footer {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: 14.5px;
+    color: var(--ink-3);
+  }
+
+  .footer strong {
+    color: var(--ink-2);
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 24px 14px 36px; }
+    .header h1 { font-size: 24px; }
+    .chips-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { padding: 16px 16px 18px; }
+    .card-title { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="header">
+    <h1>审稿标准 · 五步流程</h1>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="切换深浅色主题">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      <span id="themeLabel">深色</span>
+    </button>
+  </header>
+
+  <section class="flow">
+    <!-- 01 -->
+    <article class="step">
+      <div class="node">01</div>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">反向大纲诊断</h2>
+          <span class="badge">先修结构</span>
+        </div>
+        <p class="lead">逐段一句话概括，先查骨架，不动措辞。</p>
+        <div class="chips-4">
+          <div class="chip">主线对齐</div>
+          <div class="chip">信息冗余</div>
+          <div class="chip">逻辑顺序</div>
+          <div class="chip">节奏密度</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="step">
+      <div class="node">02</div>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">核心 6 项 + 去 AI 腔</h2>
+          <span class="badge">内容把关</span>
+        </div>
+        <div class="tier-rows">
+          <div class="tier-row">
+            <span class="tier-tag"><span class="dots"><i></i><i></i><i></i></span>优先</span>
+            <div class="tier-words">
+              <span>共鸣</span><span class="sep">/</span><span>人设一致</span><span class="sep">/</span><span>干货增量</span>
+            </div>
+          </div>
+          <div class="tier-row">
+            <span class="tier-tag"><span class="dots"><i></i><i></i><i class="off"></i></span>次之</span>
+            <div class="tier-words">
+              <span>趣味性</span><span class="sep">/</span><span>对话感</span><span class="sep">/</span><span>结构清晰</span>
+            </div>
+          </div>
+        </div>
+        <p class="scan-line"><strong>去味扫描：</strong>破折号 · 对仗句式 · 过度加粗 · AI 腔黑名单</p>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="step is-alert">
+      <div class="node">03</div>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">红队挑刺 + 钢铁人测试</h2>
+          <span class="badge">禁止迎合</span>
+        </div>
+        <p class="lead">新开独立上下文，站在最挑剔同行视角找漏洞。</p>
+        <div class="chips-4">
+          <div class="chip">构造反驳</div>
+          <div class="chip">数据查错</div>
+          <div class="chip">边界查漏</div>
+          <div class="chip">检验因果</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="step">
+      <div class="node">04</div>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">终极三问</h2>
+          <span class="badge">最后一道闸</span>
+        </div>
+        <div class="q-list">
+          <div class="q-item"><em>Q1</em><span>如果我是读者，看完会转发吗？</span></div>
+          <div class="q-item"><em>Q2</em><span>如果删掉这段，文章会缺失什么？</span></div>
+          <div class="q-item"><em>Q3</em><span>一句话概括，这篇文章核心是什么？</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 05 -->
+    <article class="step">
+      <div class="node">05</div>
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">输出修改方案</h2>
+          <span class="badge">附改写示例</span>
+        </div>
+        <div class="pipe">
+          <div class="pipe-step"><em>1</em> 调结构</div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><em>2</em> 补论点</div>
+          <span class="pipe-arrow">→</span>
+          <div class="pipe-step"><em>3</em> 去 AI 味</div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <footer class="footer">
+    <strong>深度长文：</strong>五步全做 &nbsp;·&nbsp; <strong>快讯清单：</strong>第 3 步只查错漏
+  </footer>
+</main>
+
+<script>
+  const btn = document.getElementById("themeToggle");
+  const label = document.getElementById("themeLabel");
+  const root = document.documentElement;
+  btn.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    label.textContent = next === "dark" ? "浅色" : "深色";
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1252" width="1600" height="1252">
+  <defs>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1E1C" flood-opacity="0.08"/>
+    </filter>
+    <filter id="core-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#712B13" flood-opacity="0.18"/>
+    </filter>
+    <filter id="halo-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#DFDDD4"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1252" fill="#FBFAF7"/>
+  <rect x="20" y="136" width="1560" height="820" rx="26" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1.2"/>
+  <rect x="20" y="136" width="1560" height="820" rx="26" fill="url(#dot-grid)" opacity="0.58"/>
+  <g filter="url(#halo-blur)" opacity="0.48">
+    <ellipse cx="335" cy="310" rx="225" ry="138" fill="#F5D5C8"/>
+    <ellipse cx="655" cy="285" rx="225" ry="138" fill="#CDE3F9"/>
+    <ellipse cx="960" cy="285" rx="225" ry="138" fill="#DCE4EE"/>
+    <ellipse cx="1265" cy="310" rx="225" ry="138" fill="#F9D2DD"/>
+    <ellipse cx="335" cy="580" rx="225" ry="138" fill="#F9E2C3"/>
+    <ellipse cx="1265" cy="580" rx="225" ry="138" fill="#C8ECE7"/>
+    <ellipse cx="590" cy="785" rx="225" ry="138" fill="#E5D4F4"/>
+    <ellipse cx="1020" cy="785" rx="225" ry="138" fill="#D3EDD0"/>
+  </g>
+  <g stroke-dasharray="4 5" stroke-width="1.2" opacity="0.32">
+    <line x1="800" y1="548" x2="335" y2="310" stroke="#993C1D"/>
+    <line x1="800" y1="548" x2="655" y2="285" stroke="#185FA5"/>
+    <line x1="800" y1="548" x2="960" y2="285" stroke="#334155"/>
+    <line x1="800" y1="548" x2="1265" y2="310" stroke="#A61E4D"/>
+    <line x1="800" y1="548" x2="335" y2="580" stroke="#9A5B13"/>
+    <line x1="800" y1="548" x2="1265" y2="580" stroke="#136F63"/>
+    <line x1="800" y1="548" x2="590" y2="785" stroke="#6B3FA0"/>
+    <line x1="800" y1="548" x2="1020" y2="785" stroke="#2F6B28"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <text x="800" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#2C2C2A" letter-spacing="-0.3">AI 腔黑名单 · 禁用范围词云全景图</text>
+    <text x="800" y="70" text-anchor="middle" font-size="13.5" fill="#5F5E5A">源起：AI腔黑名单.txt ＋ hooks/ai-tone-guard.sh 自动守门脚本（全量覆盖 8 大禁用域 · 75+ 字面禁词 · 8 类正则句式 · 7 个复读槽位）</text>
+    <rect x="143.6" y="88" width="277.6" height="28" rx="14" fill="#FAECE7" stroke="#E8B9A8" stroke-width="1"/>
+    <text x="282.4" y="106.5" text-anchor="middle" font-size="12.0" font-weight="600" fill="#993C1D">● 字面黑名单：出现 1 次即拦截（实色粗体词）</text>
+    <rect x="435.2" y="88" width="324.0" height="28" rx="14" fill="#E6F1FB" stroke="#B3D4F4" stroke-width="1"/>
+    <text x="597.2" y="106.5" text-anchor="middle" font-size="12.0" font-weight="600" fill="#185FA5">◆ 结构与正则句式：命中句型模具即拦截（虚线框标签）</text>
+    <rect x="773.2" y="88" width="319.5" height="28" rx="14" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1"/>
+    <text x="932.9" y="106.5" text-anchor="middle" font-size="12.0" font-weight="600" fill="#136F63">↻ 伪口语复读槽位：同篇 ≥3 次即拦截（带 ×3禁 角标）</text>
+    <rect x="1106.7" y="88" width="349.8" height="28" rx="14" fill="#F2F1EC" stroke="#D8D6CE" stroke-width="1"/>
+    <text x="1281.6" y="106.5" text-anchor="middle" font-size="12.0" font-weight="600" fill="#5F5E5A">■ 全局写作铁律：禁用破折号「——」· 禁用「不是 X，是 Y」</text>
+    <rect x="276.2" y="328.6" width="229.3" height="47.3" rx="23.7" fill="#FAECE7" fill-opacity="0.92" stroke="#B84A24" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="390.8" y="362.4" text-anchor="middle" font-size="29" font-weight="800" fill="#993C1D">不是 X，而是 Y</text>
+    <rect x="605.7" y="306.1" width="146.3" height="47.3" rx="8" fill="#E6F1FB" fill-opacity="0.90" stroke="#B3D4F4" stroke-width="1.1"/>
+    <text x="678.8" y="339.9" text-anchor="middle" font-size="29" font-weight="800" fill="#185FA5">三个维度</text>
+    <rect x="880.2" y="306.1" width="146.3" height="47.3" rx="8" fill="#EEF2F6" fill-opacity="0.90" stroke="#CBD5E1" stroke-width="1.1"/>
+    <text x="953.3" y="339.9" text-anchor="middle" font-size="29" font-weight="800" fill="#334155">众所周知</text>
+    <rect x="1154.7" y="328.6" width="146.3" height="47.3" rx="8" fill="#FCEBEF" fill-opacity="0.90" stroke="#F2B8C8" stroke-width="1.1"/>
+    <text x="1227.8" y="362.4" text-anchor="middle" font-size="29" font-weight="800" fill="#A61E4D">直接封神</text>
+    <rect x="270.3" y="516.0" width="213.6" height="43.9" rx="21.9" fill="#FDF3E7" fill-opacity="0.92" stroke="#B86E19" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="377.1" y="547.1" text-anchor="middle" font-size="26" font-weight="800" fill="#9A5B13">三连短句对对联</text>
+    <rect x="1156.5" y="512.1" width="116.7" height="47.3" rx="8" fill="#E6F4F2" fill-opacity="0.90" stroke="#AEE0D9" stroke-width="1.1"/>
+    <text x="1214.9" y="545.9" text-anchor="middle" font-size="29" font-weight="800" fill="#136F63">拍它去</text>
+    <rect x="486.1" y="722.4" width="240.2" height="43.9" rx="8" fill="#F3ECF9" fill-opacity="0.90" stroke="#D5BEEB" stroke-width="1.1"/>
+    <text x="606.1" y="753.4" text-anchor="middle" font-size="26" font-weight="800" fill="#6B3FA0">在当今数字化时代</text>
+    <rect x="860.3" y="722.7" width="265.7" height="43.3" rx="21.7" fill="#ECF5EA" fill-opacity="0.92" stroke="#3D8235" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="993.1" y="753.3" text-anchor="middle" font-size="25.5" font-weight="800" fill="#2F6B28">很多人以为X，其实Y</text>
+    <rect x="287.2" y="244.1" width="170.8" height="46.2" rx="8" fill="#FAECE7" fill-opacity="0.90" stroke="#E8B9A8" stroke-width="1.1"/>
+    <text x="372.6" y="277.0" text-anchor="middle" font-size="28" font-weight="800" fill="#993C1D">底层逻辑是</text>
+    <rect x="595.1" y="221.4" width="134.1" height="43.9" rx="8" fill="#E6F1FB" fill-opacity="0.90" stroke="#B3D4F4" stroke-width="1.1"/>
+    <text x="662.1" y="252.4" text-anchor="middle" font-size="26" font-weight="800" fill="#185FA5">本文将从</text>
+    <rect x="869.6" y="221.4" width="134.1" height="43.9" rx="8" fill="#EEF2F6" fill-opacity="0.90" stroke="#CBD5E1" stroke-width="1.1"/>
+    <text x="936.6" y="252.4" text-anchor="middle" font-size="26" font-weight="800" fill="#334155">毋庸置疑</text>
+    <rect x="1139.1" y="246.1" width="138.2" height="45.0" rx="8" fill="#FCEBEF" fill-opacity="0.90" stroke="#F2B8C8" stroke-width="1.1"/>
+    <text x="1208.2" y="278.1" text-anchor="middle" font-size="27" font-weight="800" fill="#A61E4D">降维打击</text>
+    <rect x="290.0" y="598.8" width="206.5" height="42.8" rx="21.4" fill="#FDF3E7" fill-opacity="0.92" stroke="#B86E19" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="393.3" y="628.9" text-anchor="middle" font-size="25" font-weight="800" fill="#9A5B13">填表式循环报数</text>
+    <rect x="1129.9" y="599.4" width="200.8" height="41.6" rx="20.8" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1230.3" y="628.6" text-anchor="middle" font-size="24" font-weight="800" fill="#136F63">最核心的是<tspan font-size="15.4" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <rect x="513.4" y="804.8" width="189.0" height="42.8" rx="8" fill="#F3ECF9" fill-opacity="0.90" stroke="#D5BEEB" stroke-width="1.1"/>
+    <text x="607.9" y="834.9" text-anchor="middle" font-size="25" font-weight="800" fill="#6B3FA0">随着AI的发展</text>
+    <rect x="877.0" y="804.6" width="239.1" height="40.5" rx="20.2" fill="#ECF5EA" fill-opacity="0.92" stroke="#3D8235" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="996.5" y="832.9" text-anchor="middle" font-size="23" font-weight="800" fill="#2F6B28">披露了很扎眼的数据</text>
+    <rect x="297.3" y="379.8" width="155.5" height="42.8" rx="8" fill="#FAECE7" fill-opacity="0.90" stroke="#E8B9A8" stroke-width="1.1"/>
+    <text x="375.0" y="409.9" text-anchor="middle" font-size="25" font-weight="800" fill="#993C1D">本质上就是</text>
+    <rect x="602.4" y="358.1" width="131.3" height="33.5" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="668.0" y="382.9" text-anchor="middle" font-size="23" font-weight="700" fill="#185FA5">接下来我将</text>
+    <rect x="868.2" y="357.0" width="151.7" height="32.9" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="944.1" y="381.3" text-anchor="middle" font-size="22.5" font-weight="700" fill="#334155">值得注意的是</text>
+    <rect x="1131.3" y="379.5" width="174.6" height="32.9" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1218.6" y="403.8" text-anchor="middle" font-size="22.5" font-weight="700" fill="#A61E4D">是怎么长出来的</text>
+    <rect x="311.5" y="480.7" width="165.6" height="31.1" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="394.3" y="503.6" text-anchor="middle" font-size="21" font-weight="700" fill="#9A5B13">极简·丝滑·完善</text>
+    <rect x="1122.3" y="644.9" width="170.5" height="40.5" rx="20.2" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1207.5" y="673.2" text-anchor="middle" font-size="23" font-weight="800" fill="#136F63">不得不说<tspan font-size="14.7" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <rect x="483.2" y="680.3" width="229.9" height="37.6" rx="18.8" fill="#F3ECF9" fill-opacity="0.78" stroke="#7E4EB8" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="598.1" y="706.3" text-anchor="middle" font-size="20.5" font-weight="700" fill="#6B3FA0">打开X的唯一正确方式</text>
+    <rect x="934.3" y="687.2" width="145.6" height="31.7" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1007.0" y="710.6" text-anchor="middle" font-size="21.5" font-weight="700" fill="#2F6B28">大家都在调侃</text>
+    <rect x="305.7" y="426.8" width="165.7" height="39.3" rx="19.6" fill="#FAECE7" fill-opacity="0.92" stroke="#B84A24" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="388.6" y="454.2" text-anchor="middle" font-size="22" font-weight="700" fill="#B84A24">表面X，本质Y</text>
+    <rect x="598.5" y="395.2" width="145.6" height="31.7" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="671.3" y="418.5" text-anchor="middle" font-size="21.5" font-weight="700" fill="#2472BE">带你逐一盘点</text>
+    <rect x="771.3" y="300.9" width="103.8" height="32.3" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="823.1" y="324.8" text-anchor="middle" font-size="22" font-weight="700" fill="#475569">不言而喻</text>
+    <rect x="1044.7" y="323.1" width="105.8" height="32.9" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1097.6" y="347.5" text-anchor="middle" font-size="22.5" font-weight="700" fill="#C2255C">堪称王炸</text>
+    <rect x="273.0" y="645.4" width="203.9" height="35.8" rx="17.9" fill="#FDF3E7" fill-opacity="0.78" stroke="#B86E19" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="375.0" y="670.0" text-anchor="middle" font-size="19" font-weight="700" fill="#B86E19">第一座…第二座…模具</text>
+    <rect x="1046.6" y="539.5" width="105.8" height="32.9" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1099.5" y="563.8" text-anchor="middle" font-size="22.5" font-weight="700" fill="#198779">抬头就行</text>
+    <rect x="500.4" y="646.0" width="181.3" height="30.6" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="591.1" y="668.4" text-anchor="middle" font-size="20.5" font-weight="700" fill="#7E4EB8">希望对你有所帮助</text>
+    <rect x="951.0" y="651.6" width="101.7" height="31.7" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1001.8" y="675.0" text-anchor="middle" font-size="21.5" font-weight="700" fill="#3D8235">网友纷纷</text>
+    <rect x="320.5" y="202.3" width="159.5" height="38.1" rx="19.1" fill="#FAECE7" fill-opacity="0.92" stroke="#B84A24" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="400.3" y="228.7" text-anchor="middle" font-size="21" font-weight="700" fill="#B84A24">不在X，而在Y</text>
+    <rect x="596.5" y="181.2" width="178.0" height="36.4" rx="18.2" fill="#E6F1FB" fill-opacity="0.78" stroke="#2472BE" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="685.4" y="206.2" text-anchor="middle" font-size="19.5" font-weight="700" fill="#2472BE">从…三个维度拆解</text>
+    <rect x="896.3" y="394.0" width="103.8" height="32.3" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="948.2" y="417.8" text-anchor="middle" font-size="22" font-weight="700" fill="#475569">显而易见</text>
+    <rect x="1171.8" y="416.7" width="101.7" height="31.7" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1222.7" y="440.1" text-anchor="middle" font-size="21.5" font-weight="700" fill="#C2255C">颠覆认知</text>
+    <text x="521.4" y="583.9" text-anchor="middle" font-size="18" font-weight="600" fill="#B86E19">认知上限·行动下限</text>
+    <rect x="1119.2" y="469.8" width="180.2" height="38.1" rx="19.1" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1209.3" y="496.2" text-anchor="middle" font-size="21" font-weight="700" fill="#198779">最关键的是<tspan font-size="13.4" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <rect x="514.1" y="851.4" width="233.8" height="35.8" rx="17.9" fill="#F3ECF9" fill-opacity="0.78" stroke="#7E4EB8" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="631.0" y="875.9" text-anchor="middle" font-size="19" font-weight="700" fill="#7E4EB8">我忽然觉得…(段尾顿悟)</text>
+    <rect x="930.5" y="849.0" width="118.5" height="30.6" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="989.8" y="871.5" text-anchor="middle" font-size="20.5" font-weight="700" fill="#3D8235">扎眼的数据</text>
+    <rect x="462.7" y="379.8" width="103.8" height="32.3" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="514.5" y="403.7" text-anchor="middle" font-size="22" font-weight="700" fill="#B84A24">归根结底</text>
+    <rect x="585.5" y="431.0" width="183.0" height="35.8" rx="17.9" fill="#E6F1FB" fill-opacity="0.78" stroke="#2472BE" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="677.1" y="455.6" text-anchor="middle" font-size="19" font-weight="700" fill="#2472BE">按从矮到高排一遍</text>
+    <rect x="751.4" y="265.1" width="97.6" height="30.6" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="800.2" y="287.6" text-anchor="middle" font-size="20.5" font-weight="700" fill="#475569">综上所述</text>
+    <rect x="1305.8" y="329.6" width="118.5" height="30.6" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1365.1" y="352.1" text-anchor="middle" font-size="20.5" font-weight="700" fill="#C2255C">重头戏来了</text>
+    <text x="388.9" y="708.9" text-anchor="middle" font-size="18" font-weight="600" fill="#B86E19">左手配置，右手路由</text>
+    <rect x="1284.2" y="511.9" width="137.4" height="38.1" rx="19.1" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1352.9" y="538.3" text-anchor="middle" font-size="21" font-weight="700" fill="#198779">闭眼入<tspan font-size="13.4" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <text x="762.9" y="792.2" text-anchor="middle" font-size="19" font-weight="600" fill="#7E4EB8">随着科技的发展</text>
+    <rect x="721.9" y="683.3" width="197.8" height="35.3" rx="17.6" fill="#ECF5EA" fill-opacity="0.78" stroke="#3D8235" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="820.9" y="707.4" text-anchor="middle" font-size="18.5" font-weight="700" fill="#3D8235">括号替读者算乘除法</text>
+    <rect x="420.4" y="294.9" width="136.4" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="488.6" y="316.9" text-anchor="middle" font-size="20" font-weight="700" fill="#B84A24">背后的逻辑是</text>
+    <rect x="757.1" y="336.9" width="95.6" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="804.9" y="358.9" text-anchor="middle" font-size="20" font-weight="700" fill="#2472BE">四个维度</text>
+    <rect x="1009.2" y="226.2" width="97.6" height="30.6" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1058.0" y="248.7" text-anchor="middle" font-size="20.5" font-weight="700" fill="#475569">笔者认为</text>
+    <rect x="1154.5" y="206.6" width="137.8" height="35.8" rx="17.9" fill="#FCEBEF" fill-opacity="0.78" stroke="#C2255C" stroke-width="1.25" stroke-dasharray="4 2.5"/>
+    <text x="1223.4" y="231.2" text-anchor="middle" font-size="19" font-weight="700" fill="#C2255C">往东/西跳到</text>
+    <text x="188.5" y="627.9" text-anchor="middle" font-size="17.5" font-weight="600" fill="#B86E19">不用配·不用写·不用管</text>
+    <rect x="988.4" y="593.9" width="137.4" height="38.1" rx="19.1" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1057.1" y="620.4" text-anchor="middle" font-size="21" font-weight="700" fill="#198779">无脑冲<tspan font-size="13.4" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <text x="763.6" y="825.1" text-anchor="middle" font-size="19" font-weight="600" fill="#7E4EB8">在这个时代</text>
+    <text x="1167.5" y="711.0" text-anchor="middle" font-size="19" font-weight="600" fill="#3D8235">百科无效小数点</text>
+    <rect x="463.0" y="254.5" width="95.6" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="510.8" y="276.5" text-anchor="middle" font-size="20" font-weight="700" fill="#B84A24">这意味着</text>
+    <text x="778.3" y="246.5" text-anchor="middle" font-size="18.5" font-weight="600" fill="#2472BE">三个层面</text>
+    <text x="946.2" y="209.6" text-anchor="middle" font-size="19.5" font-weight="700" fill="#475569">总而言之</text>
+    <text x="1347.8" y="276.3" text-anchor="middle" font-size="19.5" font-weight="700" fill="#C2255C">倒吸一口凉气</text>
+    <text x="185.7" y="554.1" text-anchor="middle" font-size="17" font-weight="600" fill="#B86E19">冒号+三个比喻短语</text>
+    <rect x="1335.1" y="600.1" width="75.2" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1372.7" y="622.1" text-anchor="middle" font-size="20" font-weight="700" fill="#198779">拍它在</text>
+    <text x="608.3" y="634.7" text-anchor="middle" font-size="18" font-weight="600" fill="#7E4EB8">随着技术的进步</text>
+    <text x="1008.9" y="904.9" text-anchor="middle" font-size="19" font-weight="600" fill="#3D8235">拗口电报缩写句</text>
+    <text x="216.6" y="349.7" text-anchor="middle" font-size="19" font-weight="600" fill="#CD633E">说白了就是</text>
+    <text x="535.7" y="236.0" text-anchor="middle" font-size="17.5" font-weight="600" fill="#4389CC">每座说清楚</text>
+    <text x="1088.7" y="298.2" text-anchor="middle" font-size="18" font-weight="600" fill="#64748B">不难看出</text>
+    <rect x="1316.4" y="365.2" width="75.2" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1354.0" y="387.2" text-anchor="middle" font-size="20" font-weight="700" fill="#D64072">再杀回</text>
+    <text x="195.4" y="504.4" text-anchor="middle" font-size="16" font-weight="600" fill="#CE842E">A怎么X，B怎么Y，C怎么Z</text>
+    <rect x="1349.3" y="559.3" width="95.6" height="30.0" rx="6" fill="#FFFFFF" fill-opacity="0.70"/>
+    <text x="1397.1" y="581.3" text-anchor="middle" font-size="20" font-weight="700" fill="#2E9E8F">抬头就是</text>
+    <text x="420.0" y="793.4" text-anchor="middle" font-size="18" font-weight="600" fill="#9568CC">为了进一步提升</text>
+    <text x="1126.4" y="868.2" text-anchor="middle" font-size="17" font-weight="600" fill="#53994B">震撼/炸裂的数字</text>
+    <text x="230.5" y="401.2" text-anchor="middle" font-size="18" font-weight="600" fill="#CD633E">简单来说就是</text>
+    <text x="798.9" y="389.2" text-anchor="middle" font-size="16.5" font-weight="600" fill="#4389CC">每个说清楚</text>
+    <text x="1077.0" y="379.8" text-anchor="middle" font-size="18" font-weight="600" fill="#64748B">由此可见</text>
+    <text x="1103.3" y="443.0" text-anchor="middle" font-size="18.5" font-weight="600" fill="#D64072">最后压轴的是</text>
+    <text x="558.3" y="550.6" text-anchor="middle" font-size="15.5" font-weight="500" fill="#CE842E">四项虚词排比清单</text>
+    <rect x="1304.5" y="471.3" width="163.1" height="35.3" rx="17.6" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1386.0" y="495.4" text-anchor="middle" font-size="18.5" font-weight="600" fill="#2E9E8F">最出名的是<tspan font-size="11.8" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <text x="437.3" y="829.3" text-anchor="middle" font-size="17" font-weight="600" fill="#9568CC">那一刻我意识到…</text>
+    <text x="874.2" y="671.5" text-anchor="middle" font-size="16" font-weight="500" fill="#53994B">无关供应商括号</text>
+    <text x="220.1" y="282.9" text-anchor="middle" font-size="17.5" font-weight="600" fill="#CD633E">更深一层看</text>
+    <text x="814.1" y="420.2" text-anchor="middle" font-size="16" font-weight="600" fill="#4389CC">我按从矮到高</text>
+    <text x="1040.6" y="204.9" text-anchor="middle" font-size="18" font-weight="600" fill="#64748B">与此同时</text>
+    <text x="1330.7" y="437.5" text-anchor="middle" font-size="18.5" font-weight="600" fill="#D64072">王炸级</text>
+    <text x="565.3" y="504.4" text-anchor="middle" font-size="15" font-weight="500" fill="#CE842E">山先筛·填海补·航线压</text>
+    <rect x="1311.1" y="645.0" width="163.1" height="35.3" rx="17.6" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1392.7" y="669.1" text-anchor="middle" font-size="18.5" font-weight="600" fill="#2E9E8F">最好认的是<tspan font-size="11.8" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <text x="587.6" y="909.5" text-anchor="middle" font-size="16.5" font-weight="500" fill="#9568CC">希望对大家有帮助</text>
+    <text x="1200.7" y="788.2" text-anchor="middle" font-size="16" font-weight="500" fill="#53994B">顺带科普名人典故</text>
+    <text x="551.7" y="363.3" text-anchor="middle" font-size="17.5" font-weight="600" fill="#CD633E">本质上是</text>
+    <text x="681.3" y="170.3" text-anchor="middle" font-size="15.5" font-weight="500" fill="#4389CC">我按从低到高</text>
+    <text x="853.0" y="210.3" text-anchor="middle" font-size="17" font-weight="600" fill="#64748B">综合来看</text>
+    <text x="1332.6" y="243.4" text-anchor="middle" font-size="18.5" font-weight="600" fill="#D64072">史诗级</text>
+    <rect x="1000.4" y="500.3" width="114.4" height="34.7" rx="17.4" fill="#E6F4F2" stroke="#AEE0D9" stroke-width="1.2"/>
+    <text x="1057.6" y="523.9" text-anchor="middle" font-size="18" font-weight="600" fill="#2E9E8F">…就行<tspan font-size="11.5" font-weight="700" fill="#993C1D" dx="4">×3禁</tspan></text>
+    <text x="772.9" y="741.9" text-anchor="middle" font-size="17" font-weight="600" fill="#9568CC">一起加油</text>
+    <text x="202.6" y="316.1" text-anchor="middle" font-size="17" font-weight="600" fill="#CD633E">不仅仅是</text>
+    <text x="520.7" y="191.8" text-anchor="middle" font-size="15" font-weight="500" fill="#4389CC">按四个步骤讲清楚</text>
+    <text x="1079.2" y="410.1" text-anchor="middle" font-size="17" font-weight="600" fill="#64748B">不可否认</text>
+    <text x="1398.6" y="311.9" text-anchor="middle" font-size="17" font-weight="600" fill="#D64072">压轴登场</text>
+    <text x="1317.9" y="707.2" text-anchor="middle" font-size="15.5" font-weight="500" fill="#2E9E8F">直接抄作业就行</text>
+    <text x="433.0" y="747.8" text-anchor="middle" font-size="16.5" font-weight="600" fill="#9568CC">让我们一起</text>
+    <text x="268.8" y="232.8" text-anchor="middle" font-size="16.5" font-weight="600" fill="#CD633E">背后逻辑</text>
+    <text x="530.3" y="434.9" text-anchor="middle" font-size="14.5" font-weight="500" fill="#4389CC">下面我将围绕</text>
+    <text x="970.8" y="450.2" text-anchor="middle" font-size="18" font-weight="600" fill="#64748B">笔者</text>
+    <text x="1216.1" y="195.4" text-anchor="middle" font-size="16.5" font-weight="600" fill="#D64072">非常非常</text>
+    <text x="1040.7" y="489.4" text-anchor="middle" font-size="15" font-weight="500" fill="#2E9E8F">报错发给AI就行</text>
+    <text x="713.0" y="668.0" text-anchor="middle" font-size="18" font-weight="600" fill="#9568CC">共勉</text>
+    <text x="254.0" y="438.3" text-anchor="middle" font-size="15.5" font-weight="500" fill="#CD633E">换句话说</text>
+    <text x="892.4" y="449.8" text-anchor="middle" font-size="15.5" font-weight="500" fill="#64748B">正如XX所说</text>
+    <text x="1339.5" y="210.1" text-anchor="middle" font-size="16.5" font-weight="600" fill="#D64072">极其重要</text>
+    <text x="462.8" y="870.3" text-anchor="middle" font-size="15.5" font-weight="500" fill="#9568CC">希望能给你</text>
+    <text x="347.1" y="191.6" text-anchor="middle" font-size="15.5" font-weight="500" fill="#CD633E">换个角度看</text>
+    <text x="921.2" y="176.9" text-anchor="middle" font-size="15" font-weight="500" fill="#64748B">画面里还是</text>
+    <text x="1411.4" y="419.1" text-anchor="middle" font-size="16.5" font-weight="600" fill="#D64072">至关重要</text>
+    <text x="775.0" y="630.9" text-anchor="middle" font-size="14.5" font-weight="500" fill="#9568CC">像这座城市对人的态度</text>
+    <text x="247.2" y="469.9" text-anchor="middle" font-size="15" font-weight="500" fill="#CD633E">并非X，而是Y</text>
+    <text x="1436.1" y="384.0" text-anchor="middle" font-size="16" font-weight="500" fill="#D64072">便宜大碗</text>
+    <text x="761.4" y="910.2" text-anchor="middle" font-size="15" font-weight="500" fill="#9568CC">结尾四连排比打包回收</text>
+    <text x="230.2" y="202.2" text-anchor="middle" font-size="14.5" font-weight="500" fill="#CD633E">从某种意义上说</text>
+    <text x="1129.6" y="189.8" text-anchor="middle" font-size="16" font-weight="500" fill="#D64072">斗智斗勇</text>
+    <text x="158.1" y="250.6" text-anchor="middle" font-size="14.5" font-weight="500" fill="#CD633E">某种程度上来说</text>
+    <text x="1427.1" y="238.6" text-anchor="middle" font-size="14.5" font-weight="500" fill="#D64072">怎么长出来的</text>
+    <text x="1313.1" y="175.1" text-anchor="middle" font-size="14" font-weight="500" fill="#D64072">脖子都看酸了</text>
+    <text x="1421.4" y="447.8" text-anchor="middle" font-size="14" font-weight="500" fill="#D64072">四十年天际线</text>
+    <rect x="255.0" y="295.0" width="160.1" height="30.0" rx="15.0" fill="#993C1D" filter="url(#card-shadow)"/>
+    <text x="335.0" y="315.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">① 假深刻与二元翻转</text>
+    <rect x="567.4" y="270.0" width="175.2" height="30.0" rx="15.0" fill="#185FA5" filter="url(#card-shadow)"/>
+    <text x="655.0" y="290.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">② 报幕式开场与念大纲</text>
+    <rect x="880.0" y="270.0" width="160.1" height="30.0" rx="15.0" fill="#334155" filter="url(#card-shadow)"/>
+    <text x="960.0" y="290.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">③ 传统套话与学者腔</text>
+    <rect x="1177.4" y="295.0" width="175.2" height="30.0" rx="15.0" fill="#A61E4D" filter="url(#card-shadow)"/>
+    <text x="1265.0" y="315.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">④ 戏剧化动词与综艺腔</text>
+    <rect x="247.4" y="565.0" width="175.2" height="30.0" rx="15.0" fill="#9A5B13" filter="url(#card-shadow)"/>
+    <text x="335.0" y="585.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">⑤ 三连排比与填表循环</text>
+    <rect x="1185.0" y="565.0" width="160.1" height="30.0" rx="15.0" fill="#136F63" filter="url(#card-shadow)"/>
+    <text x="1265.0" y="585.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">⑥ 伪口语与高频复读</text>
+    <rect x="496.2" y="770.0" width="187.6" height="30.0" rx="15.0" fill="#6B3FA0" filter="url(#card-shadow)"/>
+    <text x="590.0" y="790.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">⑦ 时代大词、鸡汤与顿悟</text>
+    <rect x="918.6" y="770.0" width="202.7" height="30.0" rx="15.0" fill="#2F6B28" filter="url(#card-shadow)"/>
+    <text x="1020.0" y="790.2" text-anchor="middle" font-size="14.8" font-weight="700" fill="#FFFFFF" letter-spacing="0.2">⑧ 假靶子、算账与无效精确</text>
+    <rect x="668.0" y="500.0" width="264" height="96" rx="20" fill="#2C2C2A" stroke="#993C1D" stroke-width="2.5" filter="url(#core-shadow)"/>
+    <rect x="674.0" y="506.0" width="252" height="84" rx="15" fill="none" stroke="#5F5E5A" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <text x="800" y="536" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="1">AI 腔黑名单</text>
+    <text x="800" y="561" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F5B7A3">拒绝套话 · 拒绝端着 · 直接说人话</text>
+    <text x="800" y="580" text-anchor="middle" font-size="11" fill="#B4B2A9">写入 Markdown 草稿时自动拦截</text>
+    <text x="24" y="986" font-size="15.5" font-weight="700" fill="#2C2C2A">一眼看懂：8 大禁用范围与「人话替换」速查指南</text>
+    <text x="372" y="986" font-size="12.5" fill="#888780">（颜色与上方词云聚落一一对应，写稿或审稿时遇到「禁」，直接按「改」替换）</text>
+    <rect x="20" y="1000" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="20" y="1000" width="5" height="108" rx="2.5" fill="#993C1D"/>
+    <text x="34" y="1024" font-size="13.5" font-weight="700" fill="#993C1D">① 假深刻与二元翻转</text>
+    <rect x="276.6" y="1010" width="109.4" height="20" rx="10" fill="#FAECE7"/>
+    <text x="331.3" y="1023.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#993C1D">删假靶子，直说结论</text>
+    <line x1="34" y1="1036" x2="384" y2="1036" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="34" y="1058" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>这不是工具更新，而是工作流范式的重构</text>
+    <text x="34" y="1084" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>复盘之后，我干脆重构了 Agent 工作流</text>
+    <rect x="414" y="1000" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="414" y="1000" width="5" height="108" rx="2.5" fill="#185FA5"/>
+    <text x="428" y="1024" font-size="13.5" font-weight="700" fill="#185FA5">② 报幕式开场与念大纲</text>
+    <rect x="670.6" y="1010" width="109.4" height="20" rx="10" fill="#E6F1FB"/>
+    <text x="725.3" y="1023.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#185FA5">别念大纲，直接破题</text>
+    <line x1="428" y1="1036" x2="778" y2="1036" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="428" y="1058" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>本文将从功能、架构和场景三个维度介绍</text>
+    <text x="428" y="1084" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>这是我今年最惊喜的产品，这周已当主力</text>
+    <rect x="808" y="1000" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="808" y="1000" width="5" height="108" rx="2.5" fill="#334155"/>
+    <text x="822" y="1024" font-size="13.5" font-weight="700" fill="#334155">③ 传统套话与学者腔</text>
+    <rect x="1053.8" y="1010" width="120.2" height="20" rx="10" fill="#EEF2F6"/>
+    <text x="1113.9" y="1023.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#334155">删空话，不用「笔者」</text>
+    <line x1="822" y1="1036" x2="1172" y2="1036" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="822" y="1058" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>众所周知，毋庸置疑，笔者认为显而易见</text>
+    <text x="822" y="1084" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>删掉所有零信息量铺垫，用「我」直述事实</text>
+    <rect x="1202" y="1000" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="1202" y="1000" width="5" height="108" rx="2.5" fill="#A61E4D"/>
+    <text x="1216" y="1024" font-size="13.5" font-weight="700" fill="#A61E4D">④ 戏剧化动词与综艺腔</text>
+    <rect x="1447.8" y="1010" width="120.2" height="20" rx="10" fill="#FCEBEF"/>
+    <text x="1507.9" y="1023.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#A61E4D">拒绝加戏，降为平实词</text>
+    <line x1="1216" y1="1036" x2="1566" y2="1036" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="1216" y="1058" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>往西跳到南山，再杀回罗湖，最后压轴封神</text>
+    <text x="1216" y="1084" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>往西到南山，再回到罗湖，最后一个是平安</text>
+    <rect x="20" y="1122" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="20" y="1122" width="5" height="108" rx="2.5" fill="#9A5B13"/>
+    <text x="34" y="1146" font-size="13.5" font-weight="700" fill="#9A5B13">⑤ 三连排比与填表循环</text>
+    <rect x="276.6" y="1132" width="109.4" height="20" rx="10" fill="#FDF3E7"/>
+    <text x="331.3" y="1145.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#9A5B13">打散对联，打破报数</text>
+    <line x1="34" y1="1158" x2="384" y2="1158" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="34" y="1180" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>界面极简，交互丝滑，生态完善 / 第一座…第二座…</text>
+    <text x="34" y="1206" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>看着干净用着顺手；第 3 段起改对比或故事切入</text>
+    <rect x="414" y="1122" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="414" y="1122" width="5" height="108" rx="2.5" fill="#136F63"/>
+    <text x="428" y="1146" font-size="13.5" font-weight="700" fill="#136F63">⑥ 伪口语与高频复读</text>
+    <rect x="666.4" y="1132" width="113.6" height="20" rx="10" fill="#E6F4F2"/>
+    <text x="723.2" y="1145.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#136F63">口头禅最多出现 2 次</text>
+    <line x1="428" y1="1158" x2="778" y2="1158" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="428" y="1180" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>拍它在人民南路抬头就行…拍它去滨海大道…</text>
+    <text x="428" y="1206" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>顺路往南走几百米回身拍（换具体动作，不复读）</text>
+    <rect x="808" y="1122" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="808" y="1122" width="5" height="108" rx="2.5" fill="#6B3FA0"/>
+    <text x="822" y="1146" font-size="13.5" font-weight="700" fill="#6B3FA0">⑦ 时代大词、鸡汤与顿悟</text>
+    <rect x="1043.0" y="1132" width="131.0" height="20" rx="10" fill="#F3ECF9"/>
+    <text x="1108.5" y="1145.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#6B3FA0">细节讲完即停，不喊口号</text>
+    <line x1="822" y1="1158" x2="1172" y2="1158" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="822" y="1180" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>在当今时代…我忽然觉得…是打开它的唯一正确方式</text>
+    <text x="822" y="1206" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>先把最小闭环跑通发出去（停在事实或可执行动作）</text>
+    <rect x="1202" y="1122" width="376" height="108" rx="10" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1"/>
+    <rect x="1202" y="1122" width="5" height="108" rx="2.5" fill="#2F6B28"/>
+    <text x="1216" y="1146" font-size="13.5" font-weight="700" fill="#2F6B28">⑧ 假靶子、算账与无效精确</text>
+    <rect x="1458.6" y="1132" width="109.4" height="20" rx="10" fill="#ECF5EA"/>
+    <text x="1513.3" y="1145.8" text-anchor="middle" font-size="10.6" font-weight="600" fill="#2F6B28">直摆实测，小数化整</text>
+    <line x1="1216" y1="1158" x2="1566" y2="1158" stroke="#F0EFEA" stroke-width="1"/>
+    <text x="1216" y="1180" font-size="11.5" fill="#712B13"><tspan font-weight="700" fill="#993C1D">禁：</tspan>披露扎眼数据（折合16亿）…大家调侃…很多人以为</text>
+    <text x="1216" y="1206" font-size="11.5" fill="#1E4620"><tspan font-weight="700" fill="#2F6B28">改：</tspan>直给核心数字与实测对比；392.5米写将近四百米</text>
+  </g>
+</svg>
