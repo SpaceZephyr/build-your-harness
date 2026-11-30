@@ -30,7 +30,7 @@
 | [**better-your-harness**](better-your-harness/) | 给现有 harness 体检 | 可视化体检报告 + 可一键复制的修复口令 + 换 Agent 自测 |
 | [**view-your-harness**](view-your-harness/) | 日常翻你的 harness | 本地只读工作台：文件清单 + Skill 装备台 |
 | [**space-APQR**](space-APQR/) | 按你的问题找资料，替代刷信息流 | 6 轮访谈推出年度目标、月度问题、周计划，每天推 5 条核实过的一手材料，周日加推书和跨界输入 |
-| [**writing-guidelines**](writing-guidelines/) | 让 Agent 写出人话的写作与审稿规范套件 | 写作风格铁律 + 规则速查 + 9 类去 AI 腔黑名单 + 五步审稿标准（含红队与钢铁人测试）+ 自动拦截 Hook + 词云与流程图 |
+| [**writing-guidelines**](writing-guidelines/) | 让 Agent 写出人话的写作与审稿规范套件 | 写作风格铁律 + 规则速查 + 10 类去 AI 腔黑名单 + 五步审稿标准（含红队与钢铁人测试）+ 自动拦截 Hook + 词云与流程图 |
 
 不想装 Skill，只想要几句能直接用的话？看 [PROMPTS.md](PROMPTS.md)：7 条提示词，复制给任何 Agent 就能优化你本地的 harness。
 
@@ -245,7 +245,7 @@ build-your-harness/
     ├── 写作规则速查.md          写前必读的一页速查（结构、去 AI 腔 8 法、底线）
     ├── 写作风格.md              8 条写作铁律、3 种标准叙事弧线、口播原则
     ├── 审稿标准.md              五步审稿流程（反向大纲、核心 6 项、红队与钢铁人测试）
-    ├── AI腔黑名单.txt           9 类跨题材正反例 + 75+ 字面禁词 + 正则与复读规则
+    ├── AI腔黑名单.txt           10 类跨题材正反例 + 85 条字面禁词 + 正则与复读规则
     ├── hooks/
     │   └── ai-tone-guard.sh    写入 Markdown 时自动扫描黑名单的守门脚本
     └── visuals/                词云全景图（SVG）与审稿五步流程交互页（HTML）

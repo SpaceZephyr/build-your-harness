@@ -95,7 +95,7 @@ fi
 
 if (( ${#HITS[@]} > 0 )); then
   JOINED=$(printf '%s\n' "${HITS[@]}" | paste -sd '；' -)
-  printf '检测到 AI 腔特征：%s。请对照 AI腔黑名单.txt 的 9 类抽象方法与 写作风格.md 重写。\n' "$JOINED" >&2
+  printf '检测到 AI 腔特征：%s。请对照 AI腔黑名单.txt 的 10 类抽象方法与 写作风格.md 重写。\n' "$JOINED" >&2
   exit 2
 fi
 
